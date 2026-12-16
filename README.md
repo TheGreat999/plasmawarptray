@@ -38,7 +38,7 @@
 ## Installation
 
 ```bash
-git clone https://github.com/TheGreat999/warp-tray.git
+git clone https://github.com/TheGreat999/plasmawarptray.git
 cd warp-tray
 ./install.sh
 ```
