@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=WARP Tray
+Comment=Cloudflare WARP status indicator
+Exec=@BIN@
+Terminal=false
+NoDisplay=true
+X-KDE-autostart-after=panel
+X-KDE-StartupNotify=false
+X-GNOME-Autostart-enabled=true

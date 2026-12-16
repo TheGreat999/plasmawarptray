@@ -1,0 +1,22 @@
+[package]
+name = "warp-tray"
+version = "0.1.0"
+edition = "2021"
+description = "Tiny KDE system tray indicator for Cloudflare WARP"
+license = "LGPL-2.1-or-later"
+
+[dependencies]
+# async-io keeps it single-threaded and light; "blocking" gives a plain sync API
+ksni = { version = "0.3", default-features = false, features = ["blocking", "async-io"] }
+signal-hook = "0.4"
+
+[build-dependencies]
+# Renders icons/*.svg into pixmaps at build time (no text/fonts/raster needed).
+resvg = { version = "0.50", default-features = false }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
